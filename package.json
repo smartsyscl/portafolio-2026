@@ -2,6 +2,23 @@
   "name": "mi-portafolio",
   "version": "0.1.0",
   "private": true,
+  "description": "Portafolio V2",
+  "keywords": [
+    "portafolio",
+    "developer",
+    "designer"
+  ],
+  "homepage": "https://github.com/smartsyscl/portafolio-2026#readme",
+  "bugs": {
+    "url": "https://github.com/smartsyscl/portafolio-2026/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smartsyscl/portafolio-2026.git"
+  },
+  "license": "ISC",
+  "author": "Jean Perez",
+  "main": "next-sitemap.config.js",
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",

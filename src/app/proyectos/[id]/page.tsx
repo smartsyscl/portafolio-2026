@@ -170,6 +170,18 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Pa
               </a>
             )}
 
+            {project.developmentUrl && (
+              <a
+                href={project.developmentUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg border border-amber-300/50 px-5 py-3 text-amber-800 dark:text-amber-200 font-medium hover:bg-amber-100/60 dark:hover:bg-amber-900/30 transition-colors"
+              >
+                <ExternalLink size={18} />
+                Ver versión en desarrollo
+              </a>
+            )}
+
             {project.githubUrl && (
               <a
                 href={project.githubUrl}

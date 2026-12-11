@@ -19,6 +19,24 @@ export const skills: Skill[] = [
 
 export const projects: Project[] = [
   {
+    id: 4,
+    featured: true,
+    title: "Muestrario interactivo de lámparas F de Francisca",
+    description: "Diseñé una experiencia digital para que los clientes de esta emprendedora artesana exploren los tonos de lana Cotton y visualicen combinaciones para sus lámparas antes de hacer un pedido.",
+    problem: "Los colores disponibles solo podían conocerse consultando directamente a la artesana, lo que dificultaba comparar tonos y definir una combinación antes de encargar una lámpara.",
+    solution: "Creé un muestrario interactivo donde se pueden explorar y combinar colores, previsualizar la lámpara y copiar la selección para enviarla como pedido por Instagram. La versión en desarrollo amplía la experiencia con modelos de lámpara y evoluciona hacia una plataforma de ecommerce y gestión del negocio.",
+    role: "Diseño y desarrollo de la experiencia web interactiva, catálogo de colores y flujo de selección para pedidos.",
+    impact: [
+      "Los clientes pueden explorar los tonos Cotton y visualizar combinaciones antes de contactar a la artesana.",
+      "La selección de colores se puede copiar y enviar por Instagram para facilitar el pedido.",
+      "La versión en desarrollo sienta las bases para integrar ecommerce, pagos, abonos, agenda, pedidos y administración.",
+    ],
+    techStack: ["Next.js", "React"],
+    liveUrl: "https://www.fdefrancisca.cl/",
+    developmentUrl: "https://dev.fdefrancisca.cl/",
+    image: "/proyectos/fdefrancisca.svg",
+  },
+  {
     id: 1,
     title: "Cotizador de Proyectos",
     description: "La plataforma digitaliza y automatiza el proceso de generación de cotizaciones, ofreciendo una experiencia de usuario fluida y guiada, e integrando inteligencia artificial para asistir en la estimación de costos.",
@@ -67,7 +85,7 @@ export const projects: Project[] = [
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
     liveUrl: "https://viena-landing-page.vercel.app/",
     image: "/proyectos/viena.png"  
-  }
+  },
 ];
 
 export function getProjectById(id: number): Project | undefined {

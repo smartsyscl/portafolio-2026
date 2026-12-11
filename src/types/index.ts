@@ -1,5 +1,6 @@
 export interface Project {
   id: number;
+  featured?: boolean;
   title: string;
   description: string;
   problem: string;
@@ -8,6 +9,7 @@ export interface Project {
   impact: string[];
   techStack: string[];
   liveUrl?: string;
+  developmentUrl?: string;
   githubUrl?: string;
   image: string;
 }
